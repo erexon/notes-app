@@ -50,7 +50,7 @@ function AuthForm({ onLogin }) {
 
   return (
     <form className="card" onSubmit={submit}>
-      <h2>{mode === 'login' ? 'Autentificare' : 'Cont nou'}</h2>
+      <h2>{mode === 'login' ? 'Autentificare (CI/CD)' : 'Cont nou'}</h2>
       <input placeholder="Utilizator" value={username} onChange={(e) => setUsername(e.target.value)} />
       <input placeholder="Parolă" type="password" value={password} onChange={(e) => setPassword(e.target.value)} />
       {error && <p className="error">{error}</p>}

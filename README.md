@@ -1,4 +1,4 @@
-# Notițe – aplicație pentru laboratoarele de securitate web
+# Notițe (CI/CD) – aplicație pentru laboratoarele de securitate web
 
 > ⚠️ **Aplicație vulnerabilă intenționat, creată pentru învățare.** Conține greșeli de securitate puse cu bună știință. Nu o publica pe internet în forma aceasta. Rulează versiunea vulnerabilă doar local (`localhost`).
 
